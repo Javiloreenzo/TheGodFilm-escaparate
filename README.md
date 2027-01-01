@@ -2,9 +2,9 @@
 
 **Di en una frase qué te apetece ver y te recomienda películas que están en tus plataformas.**
 
-### 👉 [thegodfilm.duckdns.org](https://thegodfilm.duckdns.org) · fase beta
+### 👉 [thegodfilm.com](https://thegodfilm.com) · fase beta
 
-[![Portada de TheGodFilm](img/portada.png)](https://thegodfilm.duckdns.org)
+[![Portada de TheGodFilm](img/portada.png)](https://thegodfilm.com)
 
 - Entiende frases como *"una de terror, pero que no sea de zombis"*
 - Más de 13.000 películas de 11 plataformas de España
